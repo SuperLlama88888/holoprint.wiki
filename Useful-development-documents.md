@@ -1,0 +1,16 @@
+- Java block models: https://github.com/InventivetalentDev/minecraft-assets/blob/1.21.1/assets/minecraft/models/block/_all.json
+- https://raw.githubusercontent.com/Amulet-Team/Minecraft-Data/main/platforms/bedrock/versions/1.21.3.01/generated/block/block_palette.json (like the official block states but with a version number at the top.)
+- https://github.com/Amulet-Team/Minecraft-Data/blob/main/platforms/bedrock/generators/BedrockData/BedrockData/generators/block.cpp
+- https://github.com/LiteLDev/LeviLamina/blob/107e58517dd5e56592a476b112dcd2c524b1f26b/src/mc/world/level/block/Block.h#L346
+- og block shapes from old resource pack (original version of Mad Hatter's block_definition.json): https://github.com/gentlegiantJGC/Minecraft-Model-Reader/blob/master/minecraft_model_reader/api/resource_pack/bedrock/blockshapes.json
+- Resource pack as a replacement for the patches in TextureAtlas? https://github.com/gentlegiantJGC/Minecraft-Model-Reader/blob/master/minecraft_model_reader/api/resource_pack/bedrock/bedrock_vanilla_fix/blocks.json
+- structura web/structura block: https://github.com/structuraBlock/structuraBlock.github.io (https://str.cxblog.fun/)
+  - this project uses "pyscript" to run Python in the browser with WASM. It is laggy though, took 14.6s to load first for me and roughly 30s to generate the village pack (~22k blocks) and it takes 400-500mb of ram. this takes 1-2 seconds and and ~140mb ram (yes I want to optimise that)
+- https://github.com/mrpatches123/patchy-api
+- https://github.com/CrowdingFaun624/BedrockDataMiner/tree/main
+- Slightly outdated block states list: https://learn.microsoft.com/en-us/minecraft/creator/reference/content/blockreference/examples/intrinsicblockstateslist?view=minecraft-bedrock-experimental
+- Block palette dumper addon: https://github.com/Alemiz112/BedrockUtils/tree/master
+  - run the addon in BDS with a local server to get a file of all the blocks and their possible states. really useful
+- Structure of decompiled functions/classes in MCBE: https://github.com/bricktea/MCStructure
+- All in-game block shapes: https://wiki.mcbe-dev.net/p/%E6%96%B9%E5%9D%97/BlockShape
+- Updating old blocks: https://github.com/pmmp/BedrockBlockUpgradeSchema
