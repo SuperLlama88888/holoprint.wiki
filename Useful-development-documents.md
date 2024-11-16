@@ -14,3 +14,27 @@
 - Structure of decompiled functions/classes in MCBE: https://github.com/bricktea/MCStructure
 - All in-game block shapes: https://wiki.mcbe-dev.net/p/%E6%96%B9%E5%9D%97/BlockShape
 - Updating old blocks: https://github.com/pmmp/BedrockBlockUpgradeSchema
+
+### Block entity data needed
+- Banner: rendering texture
+- Bed: colour
+- Campfire/soul campfire: items being cooked
+- Cauldron: water colour, potion content
+- Chest: double chests, inventory
+- Crafter: inventory
+- Decorated pot: sherd faces, inventory
+- Dispenser/dropper: inventory
+- Enchantment table: book rotation?!?!?!
+- Flower pot: block inside the pot
+- Furnace: inventory
+- Hopper: inventory
+- Item frame: item inside, rotation
+- Jukebox: inventory (disc inside)
+- Lectern: showing book or not
+- Mob spawner: mob inside
+- Moving block: none? this is a wacky one
+- Nether reactor: active or not (documentation on this is poor)
+- Piston: pushing progress?????? I reckon if it's currently pushing/pulling we make it finish to avoid confusion
+- Shulker box: facing direction, inventory
+- Sign/hanging sign: text
+- Skull: skull type, rotation for when on floor
