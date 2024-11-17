@@ -1,3 +1,5 @@
+![HoloPrint](https://github.com/SuperLlama88888/holoprint/raw/main/assets/banner.png)
+
 Welcome to the HoloPrint wiki! You can navigate to one of the following pages:
 
 ### [Usage instructions:](https://github.com/SuperLlama88888/holoprint/wiki/1.-Usage-instructions)
